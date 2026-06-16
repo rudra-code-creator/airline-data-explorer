@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Cursor / IDE
+.cursor/
+.vscode/
+
+# Python tooling caches
+.pytest_cache/
+.mypy_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# App-generated data caches
+data/map_*.html
+data/_map_*.html
+data/routes_by_parent.json
+data/aircraft_photo_cache/
